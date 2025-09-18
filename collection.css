@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #064439;
+    overflow-x: hidden;
+
+}
+
+body h1 {
+    position: relative;
+    top: 15px;
+    color: #eee7ce;
+    text-align: center;
+    font-style: italic;
+
+}
+
+header {
+    background-color: #064439;
+    display: flex;
+    gap: 15px;
+    position: relative;
+    left: 20px;
+    top: 50px;
+
+}
+
+.container {
+    width: 400px;
+    background-color: #eee7ce;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.container img {
+    width: 350px;
+    height: 300px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.container img:hover {
+    transform: scale(1.1);
+}
+
+.container h3 {
+    text-align: center;
+    color: #064439;
+    font-style: oblique;
+
+}
+
+.container p {
+    text-align: center;
+    color: #064439;
+    font-size: small;
+    position: relative;
+    top: 10px;
+
+}
+
+.cento {
+    width: 400px;
+    background-color: #eee7ce;
+    padding: 15px;
+    border-radius: 15px;
+
+}
+
+.cento img {
+    width: 350px;
+    height: 300px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 8px;
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.cento img:hover {
+    transform: scale(1.1);
+
+}
+
+
+.cento h3 {
+    text-align: center;
+    color: #064439;
+    font-style: oblique;
+}
+
+.cento p {
+    text-align: center;
+    color: #064439;
+    font-size: small;
+    position: relative;
+    top: 10px;
+}
+
+.chiron {
+    width: 400px;
+    background-color: #eee7ce;
+    padding: 15px;
+    border-radius: 15px;
+
+}
+
+.chiron img {
+    width: 350px;
+    height: 300px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 8px;
+    transition: transform 0.3s ease-in-out;
+   
+}
+
+.chiron img:hover {
+    transform: scale(1.1);
+
+}
+
+
+.chiron h3 {
+    text-align: center;
+    color: #064439;
+    font-style: oblique;
+}
+
+.chiron p {
+    text-align: center;
+    color: #064439;
+    font-size: small;
+    position: relative;
+    top: 10px;
+}
+
+.second-h {
+    position: relative;
+    top: 20vh;
+    color: #eee7ce;
+
+}
+
+section {
+    display: flex;
+    gap: 15px;
+    position: relative;
+    left: 40vh;
+    top: 30vh;
+    padding: 20px;
+
+}
+
+section .type-35 {
+    width: 400px;
+    background-color: #eee7ce;
+    border-radius: 15px;
+    padding: 15px;
+
+}
+
+.type-35 img {
+    width: 350px;
+    height: 300px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 8px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.type-35 img:hover {
+    transform: scale(1.1);
+
+
+}
+
+.type-35 h3 {
+    text-align: center;
+    color: #064439;
+    font-style: oblique;
+}
+
+.type-35 p {
+    text-align: center;
+    color: #064439;
+    font-size: small;
+    position: relative;
+    top: 10px;
+
+}
+
+section .type-41 {
+    width: 400px;
+    background-color: #eee7ce;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.type-41 img {
+    width: 350px;
+    height: 300px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    left: 8px; 
+    transition: transform 0.3s ease-in-out;
+
+}
+
+.type-41 img:hover {
+    transform: scale(1.1);
+}
+
+.type-41 h3 {
+    text-align: center;
+    color: #064439;
+    font-style: oblique;
+}
+
+.type-41 p {
+    text-align: center;
+    color: #064439;
+    font-size: small;
+    position: relative;
+    top: 10px;
+}
